@@ -1,12 +1,37 @@
-# Github Autopilot
+<p align="center">
+  <img src="docs/icon.png" width="112" alt="Значок приложения Github Autopilot">
+</p>
 
-[English](README.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · **Русский** · [中文](README.zh.md) · [हिन्दी](README.hi.md)
+<h1 align="center">Github Autopilot</h1>
+
+<p align="center">
+  <b>Публикация проекта на GitHub из одного ZIP-файла</b><br>
+  репозиторий · все файлы одним коммитом · темы · релиз с файлами · работает в фоне · 11 языков
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img alt="Лицензия: Apache-2.0" src="https://img.shields.io/badge/License-Apache--2.0-blue"></a>
+  <img alt="Android 8.0+" src="https://img.shields.io/badge/Android-8.0%2B-3DDC84">
+  <a href="../../releases/latest"><img alt="Version 1.0" src="https://img.shields.io/badge/Version-1.0-success"></a>
+  <img alt="Подключается только к API GitHub" src="https://img.shields.io/badge/Internet-GitHub%20API%20only-lightgrey">
+</p>
+
+<p align="center">
+  <a href="README.md">English</a> ·
+  <a href="README.fr.md">Français</a> ·
+  <a href="README.de.md">Deutsch</a> ·
+  <b>Русский</b> ·
+  <a href="README.zh.md">中文</a> ·
+  <a href="README.hi.md">हिन्दी</a>
+</p>
+
+---
 
 На входе один ZIP-файл. Android-приложение создаёт репозиторий на GitHub, загружает все файлы,
 задаёт темы (topics) и публикует релиз вместе с файлами. Без браузера, без перетаскивания файлов,
 без ограничения в 100 файлов за одну загрузку.
 
-Версия 1.0 · Android 8.0 и новее · Kotlin, Jetpack Compose
+**Скачать:** APK находится на [странице релизов](../../releases/latest). Требуется Android 8.0 или новее.
 
 <p>
   <img src="docs/screenshots/ru/01-form.png" width="200" alt="Форма, заполненная из ZIP">

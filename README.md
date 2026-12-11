@@ -1,12 +1,37 @@
-# Github Autopilot
+<p align="center">
+  <img src="docs/icon.png" width="112" alt="Github Autopilot app icon">
+</p>
 
-**English** · [Deutsch](README.de.md) · [Français](README.fr.md) · [Русский](README.ru.md) · [中文](README.zh.md) · [हिन्दी](README.hi.md)
+<h1 align="center">Github Autopilot</h1>
+
+<p align="center">
+  <b>Publish a project on GitHub from a single ZIP</b><br>
+  repository · all files in one commit · topics · release with files · works in the background · 11 languages
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img alt="License: Apache-2.0" src="https://img.shields.io/badge/License-Apache--2.0-blue"></a>
+  <img alt="Android 8.0+" src="https://img.shields.io/badge/Android-8.0%2B-3DDC84">
+  <a href="../../releases/latest"><img alt="Version 1.0" src="https://img.shields.io/badge/Version-1.0-success"></a>
+  <img alt="Connects only to the GitHub API" src="https://img.shields.io/badge/Internet-GitHub%20API%20only-lightgrey">
+</p>
+
+<p align="center">
+  <b>English</b> ·
+  <a href="README.fr.md">Français</a> ·
+  <a href="README.de.md">Deutsch</a> ·
+  <a href="README.ru.md">Русский</a> ·
+  <a href="README.zh.md">中文</a> ·
+  <a href="README.hi.md">हिन्दी</a>
+</p>
+
+---
 
 One ZIP goes in. The Android app creates the GitHub repository, uploads all files, sets the topics
 and publishes the release with its files. No browser, no dragging files around, no limit of
 100 files per upload.
 
-Version 1.0 · Android 8.0 or newer · Kotlin, Jetpack Compose
+**Download:** the APK is on the [Releases page](../../releases/latest). Requires Android 8.0 or later.
 
 <p>
   <img src="docs/screenshots/en/01-form.png" width="200" alt="Form filled in from the ZIP">

@@ -1,12 +1,37 @@
-# Github Autopilot
+<p align="center">
+  <img src="docs/icon.png" width="112" alt="Github Autopilot ऐप आइकन">
+</p>
 
-[English](README.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Русский](README.ru.md) · [中文](README.zh.md) · **हिन्दी**
+<h1 align="center">Github Autopilot</h1>
+
+<p align="center">
+  <b>एक ही ZIP से GitHub पर प्रोजेक्ट प्रकाशित करें</b><br>
+  रिपॉज़िटरी · एक कमिट में सभी फ़ाइलें · टॉपिक · फ़ाइलों के साथ रिलीज़ · बैकग्राउंड में काम करता है · 11 भाषाएँ
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img alt="लाइसेंस: Apache-2.0" src="https://img.shields.io/badge/License-Apache--2.0-blue"></a>
+  <img alt="Android 8.0+" src="https://img.shields.io/badge/Android-8.0%2B-3DDC84">
+  <a href="../../releases/latest"><img alt="Version 1.0" src="https://img.shields.io/badge/Version-1.0-success"></a>
+  <img alt="केवल GitHub API से जुड़ता है" src="https://img.shields.io/badge/Internet-GitHub%20API%20only-lightgrey">
+</p>
+
+<p align="center">
+  <a href="README.md">English</a> ·
+  <a href="README.fr.md">Français</a> ·
+  <a href="README.de.md">Deutsch</a> ·
+  <a href="README.ru.md">Русский</a> ·
+  <a href="README.zh.md">中文</a> ·
+  <b>हिन्दी</b>
+</p>
+
+---
 
 बस एक ZIP डालिए। यह Android ऐप GitHub रिपॉज़िटरी बनाता है, सभी फ़ाइलें अपलोड करता है, टॉपिक सेट
 करता है और फ़ाइलों के साथ रिलीज़ प्रकाशित करता है। न ब्राउज़र, न फ़ाइलें इधर-उधर खींचना, न प्रति
 अपलोड 100 फ़ाइलों की सीमा।
 
-संस्करण 1.0 · Android 8.0 या नया · Kotlin, Jetpack Compose
+**डाउनलोड:** APK [रिलीज़ पेज](../../releases/latest) पर है। Android 8.0 या नया आवश्यक है।
 
 <p>
   <img src="docs/screenshots/hi/01-form.png" width="200" alt="ZIP से भरा गया फ़ॉर्म">

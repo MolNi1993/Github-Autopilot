@@ -1,10 +1,35 @@
-# Github Autopilot
+<p align="center">
+  <img src="docs/icon.png" width="112" alt="Github Autopilot 应用图标">
+</p>
 
-[English](README.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Русский](README.ru.md) · **中文** · [हिन्दी](README.hi.md)
+<h1 align="center">Github Autopilot</h1>
+
+<p align="center">
+  <b>用一个 ZIP 在 GitHub 上发布项目</b><br>
+  仓库 · 一次提交上传全部文件 · 主题 · 带文件的发布版本 · 后台运行 · 11 种语言
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img alt="许可证：Apache-2.0" src="https://img.shields.io/badge/License-Apache--2.0-blue"></a>
+  <img alt="Android 8.0+" src="https://img.shields.io/badge/Android-8.0%2B-3DDC84">
+  <a href="../../releases/latest"><img alt="Version 1.0" src="https://img.shields.io/badge/Version-1.0-success"></a>
+  <img alt="仅连接 GitHub API" src="https://img.shields.io/badge/Internet-GitHub%20API%20only-lightgrey">
+</p>
+
+<p align="center">
+  <a href="README.md">English</a> ·
+  <a href="README.fr.md">Français</a> ·
+  <a href="README.de.md">Deutsch</a> ·
+  <a href="README.ru.md">Русский</a> ·
+  <b>中文</b> ·
+  <a href="README.hi.md">हिन्दी</a>
+</p>
+
+---
 
 只需放入一个 ZIP：这款 Android 应用会创建 GitHub 仓库、上传全部文件、设置主题（topics），并发布带有文件的发布版本。无需浏览器，无需来回拖动文件，也没有每次上传最多 100 个文件的限制。
 
-版本 1.0 · Android 8.0 及以上 · Kotlin、Jetpack Compose
+**下载：** APK 位于[发布页面](../../releases/latest)。需要 Android 8.0 或更高版本。
 
 <p>
   <img src="docs/screenshots/zh/01-form.png" width="200" alt="根据 ZIP 填好的表单">
