@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- the route already flown: three commits on a branch -->
+    <path
+        android:pathData="M32.5,77L45.5,62.7"
+        android:strokeColor="#8CFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.8" />
+    <path android:fillColor="#A6FFFFFF" android:pathData="M32.5,77m-2.4,0a2.4,2.4 0,1 1,4.8 0a2.4,2.4 0,1 1,-4.8 0" />
+    <path android:fillColor="#CCFFFFFF" android:pathData="M37.6,71.4m-2.8,0a2.8,2.8 0,1 1,5.6 0a2.8,2.8 0,1 1,-5.6 0" />
+    <path android:fillColor="#F2FFFFFF" android:pathData="M42.9,65.6m-3.2,0a3.2,3.2 0,1 1,6.4 0a3.2,3.2 0,1 1,-6.4 0" />
+    <!-- paper plane -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M78,32L30.5,49.6L48.2,57.6Z" />
+    <path android:fillColor="#FFDCE6FF" android:pathData="M78,32L48.2,57.6L58.6,77.5Z" />
+    <path android:fillColor="#FF9DB3F2" android:pathData="M48.2,57.6L50.6,70.6L55.4,63.9Z" />
+</vector>

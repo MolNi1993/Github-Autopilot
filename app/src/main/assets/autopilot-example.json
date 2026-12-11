@@ -1,0 +1,27 @@
+{
+  "autopilot": 1,
+  "repository": {
+    "name": "My-App",
+    "description": "One sentence that says what the project does.",
+    "homepage": "",
+    "visibility": "public",
+    "has_issues": true,
+    "has_projects": false,
+    "has_wiki": false,
+    "has_discussions": false,
+    "if_exists": "abort"
+  },
+  "topics": ["android", "kotlin", "offline"],
+  "commit": {
+    "message": "Version 1.0",
+    "executable": ["gradlew"]
+  },
+  "release": {
+    "tag": "v1.0",
+    "title": "My App 1.0",
+    "body_file": "RELEASE_NOTES.md",
+    "draft": false,
+    "prerelease": false,
+    "latest": true
+  }
+}

@@ -1,0 +1,22 @@
+# build results and caches
+.gradle/
+.kotlin/
+build/
+captures/
+.cxx/
+*.apk
+*.aab
+
+# machine-specific files
+local.properties
+.idea/
+*.iml
+.DS_Store
+
+# local editions and signing material never belong into a repository
+private-flavor.properties
+README-privat.md
+signing/
+*.jks
+*.keystore
+*.p12

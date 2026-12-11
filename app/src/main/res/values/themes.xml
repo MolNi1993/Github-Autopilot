@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Only the window behind the Compose content; all colours of the app live in ui/Theme.kt. -->
+    <style name="Theme.GithubAutopilot" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/window_background</item>
+    </style>
+    <color name="window_background">#FFF8F9FF</color>
+</resources>
